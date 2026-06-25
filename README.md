@@ -69,3 +69,25 @@ This site was cloned for educational/archival purposes. The content remains the 
 ---
 Cloned by: leonseng
 Date: 2026-06-25
+
+---
+
+## 🚀 Deploying to GitHub Pages
+
+This repository is configured for automatic deployment via GitHub Actions.
+
+### Auto-Deployment
+Whenever you push changes to the `main` branch, GitHub Actions will automatically:
+1. Build the site from `/site/` folder
+2. Deploy it to GitHub Pages
+3. Your site will be live at: **https://leonseng.github.io/atlas-smiles-dental/**
+
+### Manual Deployment
+If auto-deployment isn't working:
+1. Go to Settings → Pages (in your repository)
+2. Select "Deploy from a branch"
+3. Branch: `main`, Folder: `/root`
+4. Click Save
+
+### Access Your Live Site
+Once deployed, visit: **https://leonseng.github.io/atlas-smiles-dental/**
