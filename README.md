@@ -66,13 +66,10 @@ python -m http.server 8000
 
 This site was cloned for educational/archival purposes. The content remains the property of Atlas Smiles Dental.
 
----
 Cloned by: leonseng
 Date: 2026-06-25
 
----
 
-## 🚀 Deploying to GitHub Pages
 
 This repository is configured for automatic deployment via GitHub Actions.
 
